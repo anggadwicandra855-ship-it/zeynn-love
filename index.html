@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zeynn ♡ Nanas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Audio dengan preload auto -->
+    <audio id="bg-music" src="assets/song.mp3" loop preload="auto"></audio>
+
+    <main id="app">
+        <!-- BOOT SCREEN -->
+        <section id="boot-screen" class="screen active">
+            <div class="boot-container">
+                <div class="brand">Z E Y N N</div>
+                <div class="brand-sub">S T U D I O S</div>
+                <div id="boot-status" class="boot-status">INITIALIZING SYSTEM FOR NANAS...</div>
+                <div class="boot-bar">
+                    <div id="boot-progress" class="boot-progress"></div>
+                </div>
+                <div id="boot-percent" class="boot-percent">0%</div>
+            </div>
+        </section>
+
+        <!-- ENVELOPE SCREEN -->
+        <section id="envelope-screen" class="screen">
+            <div class="envelope-container">
+                <div class="small-label">SPECIAL MESSAGE FOR NANAS ♡</div>
+                <div id="envelope" class="envelope">
+                    <div class="envelope-flap"></div>
+                    <div class="envelope-body"><div class="heart">♥</div></div>
+                </div>
+                <div class="open-text">TAP TO OPEN</div>
+            </div>
+        </section>
+
+        <!-- LOVE.exe -->
+        <section id="love-screen" class="screen">
+            <div class="love-window">
+                <div class="window-title"><span>♥ LOVE.exe — FOR NANAS</span><span class="window-buttons">— □ ×</span></div>
+                <div class="window-content">
+                    <div class="window-heart">♥</div>
+                    <h1>Halo Nanas Cantik... ♡</h1>
+                    <p>Ada pesan penting dari Zeynn nih, dibaca pelan-pelan yaa...</p>
+                    <button id="continue-button">BUKA PESAN ♡</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- MESSAGE SCREEN -->
+        <section id="message-screen" class="screen">
+            <div class="message-container">
+                <div class="message-heart">♥</div>
+                <h1 id="message-title">Buat Nanas Sayang...</h1>
+                <p id="typed-message" class="typed-message"></p>
+                <button id="next-message" class="message-button">LANJUT ♡</button>
+            </div>
+        </section>
+
+        <!-- QUESTION SCREEN -->
+        <section id="question-screen" class="screen">
+            <div class="question-container">
+                <div class="question-name" id="question-name">FOR NANAS</div>
+                <div class="couple-character">
+                    <img id="couple-image" src="assets/cat-question.png" alt="Cat">
+                </div>
+                <h1 class="question-title">Jangan overthink lagi ya sayang...<br>Will you always stay with me?</h1>
+                <div class="answer-area" id="answer-area">
+                    <button id="yes-button" class="answer-button yes-button">YES, I WILL ♡</button>
+                    <button id="maybe-button" class="answer-button maybe-button">MAYBE... 😜</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- HAPPY SCREEN -->
+        <section id="happy-screen" class="screen">
+            <div class="happy-container">
+                <div class="happy-heart">♥</div>
+                <img id="happy-image" class="happy-couple" src="assets/cat-final.png" alt="Happy">
+                <h1>YAY... YOU SAID YES! ♡</h1>
+                <p><strong>NANAS</strong>, makasih ya udah selalu bertahan. I'm really glad it's you. Forever & Always ♥</p>
+            </div>
+        </section>
+
+        <!-- MAYBE SCREEN -->
+        <section id="maybe-screen" class="screen">
+            <div class="maybe-container">
+                <div class="maybe-heart">😭</div>
+                <div class="couple-character">
+                    <img id="maybe-image" class="maybe-couple" src="assets/cat-runaway.png" alt="Runaway">
+                </div>
+                <h1>EHH... NANAS KOK KABUR? 😭</h1>
+                <p>Jangan overthinking lagi yaa cantik... Aku cuma mau kamu tahu kalau kamu berarti banget.</p>
+                <button id="back-to-question" class="message-button">SINI BALIK LAGI ♡</button>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
