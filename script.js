@@ -1,4 +1,4 @@
-const HER_NAME = "NANAS";
+const HER_NAME = "SOMEONE";
 const ASSETS = {
     question: "assets/cat-question.png",
     maybe: "assets/cat-maybe.png",
@@ -31,7 +31,7 @@ function startMusic() {
 }
 
 /* BOOT SYSTEM */
-const bootMessages = ["INITIALIZING SYSTEM FOR NANAS...", "LOADING SWEET MEMORIES...", "CLEARING OVERTHINKING...", "PREPARING SPECIAL MESSAGE...", "SYSTEM READY FOR NANAS ♡"];
+const bootMessages = ["INITIALIZING SYSTEM FOR SOMEONE...", "LOADING SWEET MEMORIES...", "CLEARING OVERTHINKING...", "PREPARING SPECIAL MESSAGE...", "SYSTEM READY FOR SOMEONE ♡"];
 let progress = 0;
 
 function boot() {
@@ -57,7 +57,7 @@ function boot() {
 function typeMessage() {
     const typedElement = document.getElementById("typed-message");
     const nextBtn = document.getElementById("next-message");
-    const message = `Hai Nanas tersayang... ♥\n\nMaaf yaa kalau sempat bikin kamu overthinking atau kesal...\nJujur, kamu itu sosok yang berharga banget buat aku.\n\nSetiap hari bareng kamu itu selalu spesial,\ndan aku cuma mau kamu tersenyum terus tanpa perlu ragu lagi.\n\nAda satu hal kecil yang mau aku tanyain ke kamu... ♡`;
+    const message = `Hai kamu semesta ku... ♥\n\nMaaf yaa kalau sempat bikin kamu overthinking atau kesal...\nJujur, kamu itu sosok yang berharga banget buat aku.\n\nSetiap hari bareng kamu itu selalu spesial,\ndan aku cuma mau kamu tersenyum terus tanpa perlu ragu lagi.\n\nAda satu hal kecil yang mau aku tanyain ke kamu... ♡`;
     let index = 0;
     typedElement.textContent = "";
     function type() {
